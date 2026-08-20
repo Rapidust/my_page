@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>歡迎光臨</title>
+
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: "Noto Sans TC", "Microsoft JhengHei", sans-serif;
+      min-height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+
+      /* 湖水綠背景 */
+      background: linear-gradient(135deg, #b8eee5, #6ccfc3);
+      color: #245c57;
+    }
+
+    .card {
+      width: 90%;
+      max-width: 600px;
+      padding: 60px 40px;
+      text-align: center;
+
+      background: rgba(255, 255, 255, 0.85);
+      border-radius: 30px;
+      box-shadow: 0 15px 40px rgba(30, 100, 90, 0.2);
+
+      backdrop-filter: blur(10px);
+    }
+
+    .icon {
+      font-size: 60px;
+      margin-bottom: 20px;
+    }
+
+    h1 {
+      font-size: 42px;
+      color: #238f83;
+      margin-bottom: 15px;
+    }
+
+    p {
+      font-size: 18px;
+      color: #4d7772;
+      line-height: 1.8;
+      margin-bottom: 30px;
+    }
+
+    button {
+      border: none;
+      padding: 14px 32px;
+      border-radius: 30px;
+
+      background: #49bfb1;
+      color: white;
+      font-size: 17px;
+      cursor: pointer;
+
+      transition: 0.3s;
+    }
+
+    button:hover {
+      background: #329f93;
+      transform: translateY(-3px);
+      box-shadow: 0 8px 18px rgba(50, 159, 147, 0.3);
+    }
+
+    #message {
+      margin-top: 20px;
+      font-size: 16px;
+      color: #238f83;
+      min-height: 24px;
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="card">
+    <div class="icon">🌿</div>
+
+    <h1>歡迎光臨！</h1>
+
+    <p>
+      很高興見到你！<br>
+      這是一個清新、舒服的湖水綠小網站。
+    </p>
+
+    <button onclick="welcome()">點我一下</button>
+
+    <div id="message"></div>
+  </div>
+
+  <script>
+    function welcome() {
+      document.getElementById("message").textContent =
+        "✨ 謝謝你的光臨，祝你今天有個美好的一天！";
+    }
+  </script>
+
+</body>
+</html>
